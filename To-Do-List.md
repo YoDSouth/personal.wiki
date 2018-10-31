@@ -1,0 +1,1 @@
+Talk to Allen about using Valuation Database rather than polysystems CSVs
